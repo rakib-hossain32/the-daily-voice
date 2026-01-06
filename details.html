@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>খবরের বিস্তারিত</title>
+    <link rel="stylesheet" href="./styles//style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+     <header class="navbar">
+      <div class="nav-bg">
+        <div class="nav-top container">
+          <div class="time-location">
+            <div class="">
+              <i class="fa-solid fa-location-dot"></i>
+              <span>Dhaka, Bangladesh</span>
+            </div>
+            <div class="">
+              <i class="fa-regular fa-calendar"></i>
+              <span class="date" id="current-date"></span>
+            </div>
+          </div>
+          <a href="/" class="navbar-logo">
+            <h4>The Daily Voice</h4>
+          </a>
+          <div class="social-links">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+      </div>
+
+    </header>
+    <div class="container">
+      <button class="back-button" onclick="history.back()">ফিরে যান</button>
+
+      <div id="news-details-container" class="news-details"></div>
+    </div>
+
+    <script src="./js/script.js"></script>
+  </body>
+</html>
