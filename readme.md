@@ -48,17 +48,16 @@ No backend or database is used in this project.
 
 ## 📁 Project Structure
 
+```text
 job-task/
-│
-├── js/
-│ └── script.js # All JavaScript logic
-│
-├── styles/
-│ └── style.css # All styling and responsive rules
-│
-├── index.html # Home page
-├── details.html # News details page
-└── README.md
+├── 📂 js/
+│   └── 📜 script.js       # Handles dynamic news rendering and interactions
+├── 📂 styles/
+│   └── 🎨 style.css       # Main stylesheet for responsive layout
+├── 🏠 index.html          # Homepage with latest news and categories
+├── 📰 details.html        # Detailed view for individual news articles
+└── 📝 README.md           # Project documentation and setup guide
+```
 
 
 ---
